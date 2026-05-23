@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>IMMANUEL PASKAH CHRISTIANTO</title>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css'>
+<link rel='stylesheet' href='https://unpkg.com/aos@2.3.1/dist/aos.css'>
+<script src='https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/typed.js@2.0.12'></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif;scroll-behavior:smooth}
+body{background:#070707;color:#fff;overflow-x:hidden;background-image:radial-gradient(circle at top,#16213e,#070707)}
+#particles-js{position:fixed;width:100%;height:100%;z-index:-1}
+nav{position:fixed;width:100%;padding:20px;backdrop-filter:blur(20px);background:rgba(255,255,255,.05);display:flex;justify-content:space-between;z-index:1000}
+section{padding:100px 8%}
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;text-align:center}
+.glass{background:rgba(255,255,255,.05);padding:40px;border-radius:30px;backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.1);box-shadow:0 0 40px rgba(0,183,255,.15)}
+h1{font-size:65px;background:linear-gradient(90deg,#fff,#58d5ff,#8a5cff);-webkit-background-clip:text;color:transparent}
+.btn{padding:13px 30px;border:none;border-radius:40px;margin:10px;background:linear-gradient(45deg,#5b5cff,#00d9ff);color:white;cursor:pointer;transition:.4s}.btn:hover{transform:translateY(-6px);box-shadow:0 0 25px #00d9ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{padding:30px;border-radius:25px;background:rgba(255,255,255,.04);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08);transition:.5s}
+.card:hover{transform:translateY(-12px);box-shadow:0 0 35px #00d9ff}
+.profile{width:180px;height:180px;border-radius:50%;display:block;margin:auto;box-shadow:0 0 40px #00d9ff}
+.project img{width:100%;border-radius:15px}
+.input{width:100%;padding:15px;background:#111;border:none;border-radius:15px;color:#fff;margin:10px 0}
+.cursor{position:fixed;width:25px;height:25px;border:2px solid #00d9ff;border-radius:50%;pointer-events:none;z-index:999}
+.top{position:fixed;bottom:20px;right:20px;padding:15px;border-radius:50%;background:#00d9ff;color:black;cursor:pointer}
+footer{text-align:center;padding:40px}
+@media(max-width:768px){h1{font-size:35px}}
+</style></head><body>
+<div id='particles-js'></div><div class='cursor' id='cursor'></div>
+<nav><b>IMMANUEL</b><button class='btn' onclick='document.body.classList.toggle("light")'>🌙</button></nav>
+<section class='hero'><div class='glass' data-aos='zoom-in'><h1><span id='typed'></span></h1><br><p>Student • Web Developer • Network Engineer • Creative Thinker</p><br><button class='btn'>Explore</button><button class='btn'>Contact Me</button></div></section>
+<section data-aos='fade-up'><h2>ABOUT ME</h2><br><img class='profile' src='https://i.pravatar.cc/300'><br><p>Saya adalah siswa TKJ yang memiliki minat di bidang jaringan komputer, web development, cyber security, dan desain digital. Saya menyukai teknologi modern serta pengembangan website yang interaktif dan elegan.</p><br><div class='grid'><div class='card'>HTML/CSS 90%</div><div class='card'>Networking 85%</div><div class='card'>Linux 80%</div><div class='card'>WordPress 88%</div><div class='card'>Mikrotik 75%</div></div></section>
+<section><h2>SKILLS</h2><div class='grid'><div class='card'>HTML</div><div class='card'>CSS</div><div class='card'>JavaScript</div><div class='card'>Linux</div><div class='card'>Cisco</div><div class='card'>Mikrotik</div><div class='card'>WordPress</div><div class='card'>Cyber Security</div></div></section>
+<section><h2>PROJECTS</h2><div class='grid'> <div class='card project'><img src='https://picsum.photos/300/200?1'><h3>Portfolio Website</h3><p>Modern personal portfolio.</p><button class='btn'>View Project</button></div><div class='card project'><img src='https://picsum.photos/300/200?2'><h3>Linux Server Setup</h3><button class='btn'>View Project</button></div><div class='card project'><img src='https://picsum.photos/300/200?3'><h3>Cisco Networking Lab</h3><button class='btn'>View Project</button></div><div class='card project'><img src='https://picsum.photos/300/200?4'><h3>WordPress School Website</h3><button class='btn'>View Project</button></div></div></section>
+<section><h2>CONTACT</h2><input class='input' placeholder='Nama'><input class='input' placeholder='Email'><textarea class='input' placeholder='Pesan'></textarea><button class='btn'>Kirim</button><br><br><i class='fab fa-instagram'></i> <i class='fab fa-github'></i> <i class='fab fa-whatsapp'></i> <i class='fab fa-tiktok'></i></section>
+<div class='top' onclick='scrollTo({top:0,behavior:"smooth"})'>↑</div>
+<footer>© 2026 IMMANUEL PASKAH CHRISTIANTO. All Rights Reserved.</footer>
+<script src='https://unpkg.com/aos@2.3.1/dist/aos.js'></script>
+<script>AOS.init();particlesJS('particles-js',{particles:{number:{value:80},move:{speed:2},line_linked:{enable:true}}});new Typed('#typed',{strings:['IMMANUEL PASKAH CHRISTIANTO'],typeSpeed:70});document.addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'})</script></body></html>
